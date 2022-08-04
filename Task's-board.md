@@ -4,6 +4,12 @@ For the convenience of local development, add docker to the project.
 
 Add XDebug profiler.
 
-## FH-2
+## CI\CD epic
 
-Add ci\cd.
+### FH-2
+
+Add linter job by phpcs on push and pull request
+
+### FH-3
+
+Add unit test job by PHPUnit on push and pull request
